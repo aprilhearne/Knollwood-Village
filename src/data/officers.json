@@ -6,7 +6,7 @@
     { "role": "Treasurer", "name": "Michelle Jarrell", "email": "treasurer@knollwoodvillage.org" },
     { "role": "Secretary", "name": "Laura Ferro" }
   ],
-  "board": ["Laura Ferro", "April Hearne", "Grant Heemer", "Michelle Jarrell", "David Meinert", "Michelle Moudry", "Cheryl O'Brien", "Joe Powers", "Joel Shields", "Mary Ann Shields", "Leslie Swain", "David Wood"],
+  "board": ["Laura Ferro", "April Hearne", "Grant Heemer", "Michelle Jarrell", "David Meinert", "Gautam Mukherjee", "Cheryl O'Brien", "Joe Powers", "Scott Rose", "Joel Shields", "Mary Ann Shields", "Leslie Swain", "David Wood"],
   "committees": [
     { "name": "Architectural Control (ACC)", "chair": "Joe Powers", "members": ["David Roder", "Brent Nyquist", "Bev Blackwood", "Reed Hablinski", "Parul Vyas"], "email": "build@knollwoodvillage.org", "blurb": "Reviews building plans for compliance with the deed restrictions." },
     { "name": "Security", "chair": "David Wood", "members": ["Lee Nash"], "email": "security@knollwoodvillage.org", "blurb": "Manages the Smith Protective patrol contract and security communications." },

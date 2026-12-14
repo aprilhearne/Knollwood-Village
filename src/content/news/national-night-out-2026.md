@@ -6,8 +6,9 @@ eventDate: 2026-10-06T18:00:00-05:00
 eventEnd: 2026-10-06T19:30:00-05:00
 location: "Bailey Park, 8011 Greenbush"
 image: "/images/nno-2026-ice-cream-social.png"
-featured: true
 ---
+
+<p><strong>Thank you, neighbors.</strong> More than 100 of you came out to Bailey Park for National Night Out and free Ben &amp; Jerry's. Thank you to the Social Committee for putting it together, and to everyone who stopped by. Events like this are made possible by your annual dues.</p>
 
 <figure style="max-width:420px"><img src="/images/nno-2026-ice-cream-social.png" alt="National Night Out Ice Cream Social in Knollwood Village. Free Ben &amp; Jerry's ice cream. Tuesday, October 6, 6:00 to 7:30 PM at Bailey Park, 8011 Greenbush."/></figure>
 

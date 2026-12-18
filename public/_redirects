@@ -20,10 +20,9 @@
 /wp-content/uploads/2014/11/KVVCSectionBTII.pdf /docs/deeds/Deed-Restrictions-Braes-Terrace-II.pdf 301
 /wp-content/uploads/2014/11/KnollwoodMapDeed.png /images/knollwood-section-map.png 301
 /wp-content/uploads/2014/11/Two-Story-Diagram.pdf /docs/acc/Two-Story-Diagram.pdf 301
-/wp-content/uploads/2014/11/perkinCarWeb.jpg /images/archive/perkin-patrol-car.jpg 301
-/wp-content/uploads/2015/01/existingsign_buffalospdway.png /images/signs/old-sign-buffalo-speedway.png 301
-/wp-content/uploads/2015/01/existingsign_sbraeswood-e1421642931500.png /images/signs/old-sign-s-braeswood.png 301
-/wp-content/uploads/2015/01/newsign.jpg /images/signs/new-sign-rendering.jpg 301
+/wp-content/uploads/2015/01/existingsign_buffalospdway.png /about/#signs 301
+/wp-content/uploads/2015/01/existingsign_sbraeswood-e1421642931500.png /about/#signs 301
+/wp-content/uploads/2015/01/newsign.jpg /about/#signs 301
 /wp-content/uploads/2015/05/2016-KVCC-Newsletter-Q3-FINAL.pdf /docs/newsletters/KVV-2016-Q3.pdf 301
 /wp-content/uploads/2015/05/KVCC-2010-Q1.pdf /docs/newsletters/KVV-2010-Q1.pdf 301
 /wp-content/uploads/2015/05/KVCC-2010-Q3.pdf /docs/newsletters/KVV-2010-Q3.pdf 301
@@ -146,7 +145,7 @@
 /donation-history/ /dues/ 301
 /dues/map/ /dues/#map 301
 /email-list/ /contact/#email 301
-/email/ /email-list/ 301
+/email/ /contact/#email 301
 /esplanade-signs/ /about/#signs 301
 /home/ / 301
 /membership-login/ / 301
@@ -160,6 +159,9 @@
 /thank-you-perkin/ /security/ 301
 /thank-you/ /build/#new-construction 301
 /transaction-failed/ /dues/ 301
+/wp-content/uploads/2022/12/2022-Front-Fence-Policy.pdf /docs/deeds/Front-Fence-Guideline-2022.pdf 301
+/membership-login/membership-profile/ / 301
+/membership-login/password-reset/ / 301
 /wp-content/uploads/* /build/#documents 302
 /wp-admin/* / 302
 /?p=1688 /news/national-night-out-2026/ 301

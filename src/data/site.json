@@ -22,7 +22,10 @@
     "security": "security@knollwoodvillage.org",
     "welcome": "welcome@knollwoodvillage.org",
     "social": "social@knollwoodvillage.org",
-    "advertise": "advertise@knollwoodvillage.org"
+    "advertise": "advertise@knollwoodvillage.org",
+    "secretary": "secretary@knollwoodvillage.org",
+    "website": "kvccweb@knollwoodvillage.org",
+    "newsletter": "kvvoice@knollwoodvillage.org"
   },
   "patrol": {
     "company": "Smith Protective Services",

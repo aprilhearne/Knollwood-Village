@@ -4,7 +4,7 @@
     { "role": "President", "name": "April Hearne", "email": "president@knollwoodvillage.org" },
     { "role": "Vice President", "name": "Open position", "note": "We're looking for neighbors interested in getting involved.", "email": "president@knollwoodvillage.org" },
     { "role": "Treasurer", "name": "Michelle Jarrell", "email": "treasurer@knollwoodvillage.org" },
-    { "role": "Secretary", "name": "Laura Ferro" }
+    { "role": "Secretary", "name": "Laura Ferro", "email": "secretary@knollwoodvillage.org" }
   ],
   "board": ["Laura Ferro", "April Hearne", "Grant Heemer", "Michelle Jarrell", "David Meinert", "Gautam Mukherjee", "Cheryl O'Brien", "Joe Powers", "Scott Rose", "Joel Shields", "Mary Ann Shields", "Leslie Swain", "David Wood"],
   "committees": [

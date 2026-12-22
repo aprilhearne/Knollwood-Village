@@ -18,6 +18,10 @@ function rehypeBaseLinks() {
         if (v.startsWith('/') && !v.startsWith('//') && prefix) node.properties[attr] = prefix + v;
       }
     }
+    // Raw HTML written inside Markdown (img, a, figure) arrives as a text blob, so rewrite it too.
+    if (node.type === 'raw' && prefix && typeof node.value === 'string') {
+      node.value = node.value.replace(/\b(src|href)="\/(?!\/)/g, `$1="${prefix}/`);
+    }
     (node.children || []).forEach(walk);
   };
   return (tree) => walk(tree);

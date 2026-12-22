@@ -9,8 +9,7 @@ const year = new Date().getFullYear();
   <div class="container footer-grid">
     <div>
       <div class="f-brand"><img src={url('/images/oak-green.png')} alt="" width="40" height="40" /> <span>Knollwood Village Civic Club</span></div>
-      <p class="small">A volunteer civic club for the {site.homes} homes of Knollwood Village and Braes Terrace II in Houston, since {site.founded}. Membership is voluntary.</p>
-      <p class="small">{site.mailingAddress.join(', ')}</p>
+      <p class="small">{site.mailingAddress.slice(1).map((l) => <span>{l}<br /></span>)}</p>
     </div>
     <div>
       <h4>On This Site</h4>
@@ -35,11 +34,11 @@ const year = new Date().getFullYear();
     </div>
     <div>
       <h4>Phone Numbers</h4>
-      <p class="small"><strong>Emergency: 911</strong><br />Smith Protective dispatch: <a href={`tel:${site.patrol.dispatchTel}`}>{site.patrol.dispatch}</a><br />HPD non-emergency: <a href="tel:+17138843131">713-884-3131</a><br />City services: 311</p>
+      <p class="small phones"><strong>Emergency: 911</strong><br />Smith Protective dispatch: <a href={`tel:${site.patrol.dispatchTel}`}>{site.patrol.dispatch}</a><br />HPD non-emergency: <a href="tel:+17138843131">713-884-3131</a><br />City services: 311</p>
       <p class="small"><a href={url('/contact/#email')}>Neighborhood emails</a></p>
     </div>
   </div>
-  <div class="container copyright small">© {year} Knollwood Village Civic Club · <a href={url('/advertise/')}>Advertise in the Voice</a> · <a href={url('/news/#newsletters')}>Newsletters</a></div>
+  <div class="container copyright small">© {year} Knollwood Village Civic Club · <a href={url('/advertise/')}>Advertise in the Knollwood Village Voice Newsletter</a> · <a href={url('/news/#newsletters')}>Newsletters</a></div>
 </footer>
 <style>
   .site-footer { background: var(--brown); color: #e2d7c6; margin-top: 3rem; }
@@ -48,7 +47,8 @@ const year = new Date().getFullYear();
   .site-footer h4 { color: var(--gold); font-family: var(--font-sans); font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; margin-bottom: .75rem; }
   .site-footer ul { list-style: none; padding: 0; margin: 0; }
   .site-footer li { margin-bottom: .4rem; font-size: .95rem; }
-  .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1.2fr 1.2fr; gap: 2rem; }
+  .footer-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) max-content max-content; gap: 2.25rem; }
+  .phones { white-space: nowrap; }
   @media (max-width: 800px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
   .f-brand { display: flex; align-items: center; gap: .6rem; font-family: var(--font-serif); font-variation-settings: "SOFT" 100; font-size: 1.2rem; color: #fff; margin-bottom: .6rem; }

@@ -26,6 +26,8 @@ Static site for knollwoodvillage.org, built with Astro. Content is Markdown and 
 - Dates in news frontmatter are ISO. Event times include the Central offset, e.g. `2026-10-06T18:00:00-05:00`.
 - Keep the voice plain and warm, like a neighbor, never a sales pitch. Short sentences. No HOA-speak: KVCC is a voluntary civic club.
 - Call the patrol "Smith Protective" or "Smith," not "our patrol."
+- Always write "Knollwood Village Voice Newsletter" in full. Never "the Voice." Do not say it is quarterly or published on a schedule.
+- The club dates from 1951 ("Since 1951").
 - Write "and," never "&," in headings and UI text (the heading font makes & look like @). Brand names like Ben & Jerry's are the exception.
 - Style: 1970s oak, dark brown, forest green, brick, harvest gold, cream. Fraunces (soft) headings, Karla body. Brick-course bands and breeze-block textures are in `global.css` (`.brick-band`, `.breeze`, `.planter`, `.section-divider`).
 

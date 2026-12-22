@@ -13,33 +13,33 @@ const years = [...new Set(nl.map((n) => n.year))].sort((a, b) => b - a);
 const labels: Record<number, string> = { 1: 'Spring', 2: 'Summer', 3: 'Fall', 4: 'Winter' };
 const latest = nl[0];
 ---
-<Base title="News and Events" description="Knollwood Village Civic Club announcements, meetings, neighborhood events, and every issue of the Knollwood Village Voice newsletter since 2010.">
-  <PageHead title="News and Events" lead="Announcements from the board and the social committee, plus every issue of the Knollwood Village Voice.">
+<Base title="News and Events" description="Knollwood Village Civic Club announcements, meetings, neighborhood events, and every issue of the Knollwood Village Voice Newsletter since 2010.">
+  <PageHead title="News and Events" lead="Announcements from the board and the social committee, plus every issue of the Knollwood Village Voice Newsletter.">
     <nav class="jump small" aria-label="On this page"><a href="#upcoming">Upcoming</a><a href="#announcements">Announcements</a><a href="#newsletters">Newsletter archive</a></nav>
   </PageHead>
   <div class="container page-body">
     <div class="two-col">
       <div>
-        {upcoming.length > 0 && <section id="upcoming"><h2 style="margin-top:0">Upcoming</h2>{upcoming.map((p) => <NewsCard title={p.data.title} slug={p.id} date={p.data.date} eventDate={p.data.eventDate} location={p.data.location} description={p.data.description} />)}</section>}
+        {upcoming.length > 0 && <section id="upcoming"><h2 style="margin-top:0">Upcoming</h2>{upcoming.map((p) => <NewsCard title={p.data.title} slug={p.id} date={p.data.date} eventDate={p.data.eventDate} eventEnd={p.data.eventEnd} location={p.data.location} description={p.data.description} />)}</section>}
         <h2 id="announcements" style={upcoming.length ? '' : 'margin-top:0'}>Announcements</h2>
         {past.map((p) => <NewsCard title={p.data.title} slug={p.id} date={p.data.date} description={p.data.description} />)}
       </div>
       <aside class="aside">
         <div class="card planter" style="padding:0;overflow:hidden">
-          <a href={url(latest.file)}><img src={url('/images/newsletter-latest-cover.jpg')} alt="Cover of the latest Knollwood Village Voice" style="display:block" /></a>
+          <a href={url(latest.file)}><img src={url('/images/newsletter-latest-cover.jpg')} alt="Cover of the latest Knollwood Village Voice Newsletter" style="display:block" /></a>
           <div style="padding:1rem 1.25rem">
             <div class="eyebrow">Latest issue</div>
-            <p class="small" style="margin:0"><a href={url(latest.file)}>{labels[latest.quarter]} {latest.year} Knollwood Village Voice</a></p>
+            <p class="small" style="margin:0"><a href={url(latest.file)}>{labels[latest.quarter]} {latest.year} Knollwood Village Voice Newsletter</a></p>
           </div>
         </div>
-        <div class="card"><h3>Every Year, in Your Mailbox</h3><p class="small">The Voice goes to all 624 homes in March, June, September, and December. Local businesses can <a href={url('/advertise/')}>advertise</a> to help cover printing.</p></div>
+        <div class="card"><h3>In Your Mailbox</h3><p class="small">The Knollwood Village Voice Newsletter is mailed to all 624 homes. Local businesses can <a href={url('/advertise/')}>advertise</a> to help cover printing.</p></div>
       </aside>
     </div>
 
     <div class="section-divider" aria-hidden="true"></div>
 
     <h2 id="newsletters" style="margin-top:0">Newsletter Archive</h2>
-    <p>Every issue of the <em>Knollwood Village Voice</em> since 2010, as PDFs.</p>
+    <p>Every issue of the <em>Knollwood Village Voice Newsletter</em> since 2010, as PDFs.</p>
     <div class="years">
       {years.map((y) => (
         <div class="year">

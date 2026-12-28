@@ -48,7 +48,7 @@ const featured = upcoming[0];
   <section class="container info-grid">
     <div class="card card-green dues-card">
       <h3>{site.duesYear} Dues Are ${site.duesAmount} per Household</h3>
-      <p>Dues are voluntary. ${site.duesCivic} runs the club and ${site.duesSecurity} pays for the Smith Protective patrol.</p>
+      <p>${site.duesCivic} is dues and ${site.duesSecurity} is the security contribution.</p>
       <p>Pay by Zelle, check, or card. Please include your property address so the payment is recorded to the right home.</p>
       <p><a class="btn btn-primary" href={url('/dues/#pay')}>How to Pay</a></p>
       <p class="small" style="margin:0"><a href={url('/dues/')}>See which homes have contributed</a></p>

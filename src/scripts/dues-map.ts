@@ -1,7 +1,7 @@
 import L from 'leaflet';
 import { createMap, loadParcels, attachSearch, legendControl, base } from './map-common';
 
-const COLORS = { paid: '#4d7c55', none: '#ffffff', unknown: '#e6e2d8' };
+const COLORS = { paid: '#4d7c55', none: '#ffffff' };
 const el = document.getElementById('map');
 if (el) {
   const map = createMap(el);
@@ -13,10 +13,10 @@ if (el) {
 
   const styleFor = (f: GeoJSON.Feature) => {
     const p = f.properties as any;
-    const st = p.m ? (status[p.k]?.s ?? 'none') : 'unknown';
-    return { color: '#556', weight: 0.6, fillColor: (COLORS as any)[st], fillOpacity: st === 'none' ? 0.15 : st === 'unknown' ? 0.4 : 0.75 };
+    const st = status[p.k]?.s ?? 'none';
+    return { color: '#556', weight: 0.6, fillColor: (COLORS as any)[st], fillOpacity: st === 'none' ? 0.15 : 0.75 };
   };
-  const label = (st: string) => st === 'paid' ? 'Paid, thank you' : st === 'none' ? 'No payment recorded yet' : 'Not on the dues roll';
+  const label = (st: string) => st === 'paid' ? 'Paid, thank you' : 'No payment recorded yet';
 
   async function loadYear(y: string) {
     const r = await fetch(`${base()}/data/dues/${y}.json`);
@@ -27,7 +27,7 @@ if (el) {
     stats.innerHTML = `<strong>${d.paid}</strong> of <strong>${d.homes}</strong> households paid for ${y} (${pct}%)${asOf}`;
     layer?.setStyle(styleFor as any);
     layer?.eachLayer((l: any) => {
-      const p = l.feature.properties; const st = p.m ? (status[p.k]?.s ?? 'none') : 'unknown';
+      const p = l.feature.properties; const st = status[p.k]?.s ?? 'none';
       l.setPopupContent(`<h4>${p.a}</h4><strong>${y}:</strong> ${label(st)}<br><span style="color:#6c7280">Think this is wrong? Write to president@knollwoodvillage.org and treasurer@knollwoodvillage.org.</span><br><a href="${base()}/dues/">Pay dues</a>`);
     });
   }
@@ -45,7 +45,7 @@ if (el) {
     }).addTo(map);
     map.fitBounds(layer.getBounds(), { padding: [10, 10], animate: false });
     attachSearch(map, layer, parcels.features);
-    legendControl(`<h5>Dues status</h5><div><span class="sw" style="background:${COLORS.paid}"></span>Paid</div><div><span class="sw" style="background:${COLORS.none}"></span>Not yet recorded</div><div><span class="sw" style="background:${COLORS.unknown}"></span>Not on dues roll</div>`, 'bottomleft').addTo(map);
+    legendControl(`<h5>Dues status</h5><div><span class="sw" style="background:${COLORS.paid}"></span>Paid</div><div><span class="sw" style="background:${COLORS.none}"></span>Not paid</div>`, 'bottomleft').addTo(map);
     sel.addEventListener('change', () => loadYear(sel.value));
     loadYear(sel.value);
   });

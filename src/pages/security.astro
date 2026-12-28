@@ -59,11 +59,6 @@ const p = site.patrol;
         <li>Each civic club holds its own agreement with Smith. No neighborhood is responsible for another's fees.</li>
         <li>Because the cost is shared, our cost per home went down rather than up for roughly the same hours of coverage.</li>
       </ul>
-      <div class="table-wrap"><table>
-        <tr><th>Neighborhood</th><th>Homes</th><th>Share of patrol</th><th>Hours per week</th></tr>
-        {p.share.map((s) => <tr><td>{s.name}</td><td>{s.homes}</td><td>{s.pct}</td><td>{s.hrsWeek}</td></tr>)}
-        <tr><th>Total</th><th>{p.totalHomes.toLocaleString()}</th><th>100%</th><th>{p.hoursPerWeek}</th></tr>
-      </table></div>
       <p>Smith Protective Services has been in business since 1903 and is licensed by the Texas Department of Public Safety Private Security Board (license {p.license}). Their officers are licensed, in uniform, and patrol in a marked vehicle. Look for new Smith signs around the neighborhood and a patrol vehicle marked with the names of all four communities.</p>
 
       <h2>How the Patrol Is Funded</h2>

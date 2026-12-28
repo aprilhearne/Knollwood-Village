@@ -16,9 +16,3 @@ Every board and committee seat is a volunteer position held by a neighbor, and w
 - [How dues work and who has contributed](/dues/)
 - [Meet the board and get involved](/contact/)
 - [Neighborhood map](/map/)
-
-<h2 id="signs">Our Entrance Signs</h2>
-
-<img src="/images/about/knollwood-sign.jpg" alt="Knollwood Village entrance sign" />
-
-At the Civic Club's August 2014 residents meeting, an overwhelming majority supported replacing the neighborhood's entrance signs.

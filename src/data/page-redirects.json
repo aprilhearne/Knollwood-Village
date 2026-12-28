@@ -2,7 +2,7 @@
  "/contribute/": "/dues/",
  "/contact-us/": "/contact/",
  "/email/": "/contact/#email",
- "/esplanade-signs/": "/about/#signs",
+ "/esplanade-signs/": "/about/",
  "/bsbridge/": "/news/buffalo-speedway-bridge-2018/",
  "/contributed/": "/dues/thank-you/",
  "/thank-you/": "/build/#new-construction",
@@ -44,7 +44,7 @@
  "/newsletters/": "/news/#newsletters",
  "/email-list/": "/contact/#email",
  "/dues/map/": "/dues/#map",
- "/about/neighborhood-signs/": "/about/#signs",
+ "/about/neighborhood-signs/": "/about/",
  "/membership-login/membership-profile/": "/",
  "/membership-login/password-reset/": "/"
 }

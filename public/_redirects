@@ -20,9 +20,9 @@
 /wp-content/uploads/2014/11/KVVCSectionBTII.pdf /docs/deeds/Deed-Restrictions-Braes-Terrace-II.pdf 301
 /wp-content/uploads/2014/11/KnollwoodMapDeed.png /images/knollwood-section-map.png 301
 /wp-content/uploads/2014/11/Two-Story-Diagram.pdf /docs/acc/Two-Story-Diagram.pdf 301
-/wp-content/uploads/2015/01/existingsign_buffalospdway.png /about/#signs 301
-/wp-content/uploads/2015/01/existingsign_sbraeswood-e1421642931500.png /about/#signs 301
-/wp-content/uploads/2015/01/newsign.jpg /about/#signs 301
+/wp-content/uploads/2015/01/existingsign_buffalospdway.png /about/ 301
+/wp-content/uploads/2015/01/existingsign_sbraeswood-e1421642931500.png /about/ 301
+/wp-content/uploads/2015/01/newsign.jpg /about/ 301
 /wp-content/uploads/2015/05/2016-KVCC-Newsletter-Q3-FINAL.pdf /docs/newsletters/KVV-2016-Q3.pdf 301
 /wp-content/uploads/2015/05/KVCC-2010-Q1.pdf /docs/newsletters/KVV-2010-Q1.pdf 301
 /wp-content/uploads/2015/05/KVCC-2010-Q3.pdf /docs/newsletters/KVV-2010-Q3.pdf 301
@@ -127,7 +127,7 @@
 /2023/12/25/annual-knollwood-village-resident-2024mtg/ /news/annual-knollwood-village-resident-2024mtg/ 301
 /2023/12/26/2023-holiday-decoration-results/ /news/2023-holiday-decoration-results/ 301
 /2024/03/27/2024kvspringfest/ /news/2024kvspringfest/ 301
-/about/neighborhood-signs/ /about/#signs 301
+/about/neighborhood-signs/ /about/ 301
 /acc-faqs/ /build/#faqs 301
 /acc-submission/ /build/ 301
 /bsbridge/ /news/buffalo-speedway-bridge-2018/ 301
@@ -146,7 +146,7 @@
 /dues/map/ /dues/#map 301
 /email-list/ /contact/#email 301
 /email/ /contact/#email 301
-/esplanade-signs/ /about/#signs 301
+/esplanade-signs/ /about/ 301
 /home/ / 301
 /membership-login/ / 301
 /membership-profile/ / 301

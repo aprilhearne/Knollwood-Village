@@ -78,9 +78,8 @@ code { font-family: ui-monospace, Menlo, monospace; font-size: .9em; }
 .page-head { background: var(--white); border-bottom: 1px solid var(--line); padding: 2.25rem 0 1.75rem; }
 .brick-band { height: 12px; background: var(--brick-pattern); background-size: 64px 32px; }
 .page-head h1 { margin-bottom: .35rem; }
-.page-head .stripe-rule { margin: .6rem 0 .9rem; }
 .page-head .lead { margin: 0; max-width: 760px; }
-.page-body { padding: 2.5rem 0 4rem; }
+.page-body { padding-top: 2.5rem; padding-bottom: 4rem; }
 .prose { max-width: 780px; }
 .prose img { border-radius: var(--radius); }
 .prose h2 { padding-top: .25rem; }
@@ -137,12 +136,6 @@ form.stack input:focus { outline: 2px solid var(--gold); border-color: var(--gre
 .planter { border-bottom: 10px solid transparent; border-image: var(--brick-pattern) 0 0 32 0 / 0 0 10px 0 round; }
 .card.planter { border-radius: var(--radius) var(--radius) 0 0; }
 .section-divider { height: 1px; background: var(--line); margin: 2.5rem 0; }
-/* 1970s stripe: harvest gold, burnt orange, avocado, brown */
-.stripe { height: 14px; background: linear-gradient(to bottom, var(--gold) 0 25%, var(--orange) 25% 50%, var(--avocado) 50% 75%, var(--brown-2) 75% 100%); }
-.stripe-rule { width: 140px; height: 12px; background: linear-gradient(to bottom, var(--gold) 0 25%, var(--orange) 25% 50%, var(--avocado) 50% 75%, var(--brown-2) 75% 100%); border-radius: 3px; margin: .8rem 0 1.1rem; }
-.photo-70s { display: block; border-radius: var(--radius); overflow: hidden; }
-.photo-70s img { display: block; width: 100%; }
-.photo-70s::after { content: ""; display: block; height: 14px; background: linear-gradient(to bottom, var(--gold) 0 25%, var(--orange) 25% 50%, var(--avocado) 50% 75%, var(--brown-2) 75% 100%); }
 .card table { table-layout: fixed; width: 100%; }
 .card table td, .card table th { overflow-wrap: anywhere; word-break: break-word; padding: .45rem .35rem; }
 .card table td:first-child { width: 42%; color: var(--ink-2); }

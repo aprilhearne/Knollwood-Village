@@ -43,7 +43,7 @@ if (el) {
         l.on('mouseout', () => (l as L.Path).setStyle(styleFor(f) as any));
       },
     }).addTo(map);
-    map.fitBounds(layer.getBounds(), { padding: [10, 10] });
+    map.fitBounds(layer.getBounds(), { padding: [10, 10], animate: false });
     attachSearch(map, layer, parcels.features);
     legendControl(`<h5>Dues status</h5><div><span class="sw" style="background:${COLORS.paid}"></span>Paid</div><div><span class="sw" style="background:${COLORS.none}"></span>Not yet recorded</div><div><span class="sw" style="background:${COLORS.unknown}"></span>Not on dues roll</div>`, 'bottomleft').addTo(map);
     sel.addEventListener('change', () => loadYear(sel.value));

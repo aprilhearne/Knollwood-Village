@@ -20,7 +20,7 @@ if (el) {
         l.on('mouseout', () => layer.resetStyle(l as L.Path));
       },
     }).addTo(map);
-    map.fitBounds(layer.getBounds(), { padding: [10, 10] });
+    map.fitBounds(layer.getBounds(), { padding: [10, 10], animate: false });
     attachSearch(map, layer, fc.features);
     const items = Object.keys(SECTION_COLORS).map((s) => `<div><span class="sw" style="background:${SECTION_COLORS[s]}"></span>${SECTION_LABEL(s)}</div>`).join('');
     legendControl(`<h5>Deed sections</h5>${items}`, 'bottomleft').addTo(map);

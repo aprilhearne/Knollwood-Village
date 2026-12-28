@@ -15,7 +15,7 @@ if (el) {
         l.bindPopup(`<h4>${p.name}</h4>About ${p.homes} lots. Boundary drawn from subdivision plat records; approximate.`);
       },
     }).addTo(map);
-    map.fitBounds(layer.getBounds(), { padding: [12, 12] });
+    map.fitBounds(layer.getBounds(), { padding: [12, 12], animate: false });
     legendControl(Object.entries(COLORS).map(([n, c]) => `<div><span class="sw" style="background:${c}"></span>${n}</div>`).join(''), 'bottomleft').addTo(map);
   });
 }

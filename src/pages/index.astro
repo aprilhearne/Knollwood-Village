@@ -45,27 +45,35 @@ const featured = upcoming[0];
     </article>
   </section>
 
-  <section class="container main-grid">
-    <div>
-      <h2 style="margin-top:0">News</h2>
+  <section class="container info-grid">
+    <div class="card card-green dues-card">
+      <h3>{site.duesYear} Dues Are ${site.duesAmount} per Household</h3>
+      <p>Dues are voluntary. ${site.duesCivic} runs the club and ${site.duesSecurity} pays for the Smith Protective patrol.</p>
+      <p>Pay by Zelle, check, or card. Please include your property address so the payment is recorded to the right home.</p>
+      <p><a class="btn btn-primary" href={url('/dues/#pay')}>How to Pay</a></p>
+      <p class="small" style="margin:0"><a href={url('/dues/')}>See which homes have contributed</a></p>
+    </div>
+    <div class="card">
+      <h3>Neighborhood Emails</h3>
+      <EmailSignup compact />
+    </div>
+    <div class="card about-card">
+      <img src={url('/images/about/knollwood-sign.jpg')} alt="Knollwood Village entrance sign, brick columns under live oaks" />
+      <div class="about-card-body">
+        <h3>About the Club</h3>
+        <p class="small">The Civic Club is not an HOA. Dues are voluntary, there is no management company, and the board is elected neighbors. Dues pay for the Smith patrol, deed restriction enforcement, the esplanades, the newsletter, and events like National Night Out.</p>
+        <p class="small" style="margin:0"><a href={url('/about/')}>More about the neighborhood</a> · <a href={url('/contact/')}>Meet the board</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container news-section">
+    <h2 style="margin-top:0">News</h2>
+    <div class="news-grid">
       {upcoming.slice(1).map((p) => <NewsCard title={p.data.title} slug={p.id} date={p.data.date} eventDate={p.data.eventDate} eventEnd={p.data.eventEnd} location={p.data.location} description={p.data.description} />)}
       {recent.map((p) => <NewsCard title={p.data.title} slug={p.id} date={p.data.date} description={p.data.description} />)}
-      <p style="margin-top:1rem"><a href={url('/news/')}>All news and the newsletter archive</a></p>
     </div>
-    <aside class="aside">
-      <div class="card about-card">
-        <img src={url('/images/about/knollwood-sign.jpg')} alt="Knollwood Village entrance sign, brick columns under live oaks" />
-        <div class="about-card-body">
-          <h3>About the Club</h3>
-          <p class="small">The Civic Club is not an HOA. Dues are voluntary, there is no management company, and the board is elected neighbors. Dues pay for the Smith patrol, deed restriction enforcement, the esplanades, the newsletter, and events like National Night Out.</p>
-          <p class="small" style="margin:0">{site.duesYear} dues are ${site.duesAmount} per household. <a href={url('/dues/')}>How to pay, and who has contributed</a></p>
-        </div>
-      </div>
-      <div class="card">
-        <h3>Neighborhood Emails</h3>
-        <EmailSignup compact />
-      </div>
-    </aside>
+    <p style="margin-top:1rem"><a href={url('/news/')}>All news and the newsletter archive</a></p>
   </section>
 </Base>
 <style>
@@ -81,8 +89,12 @@ const featured = upcoming[0];
   .announce h2 a { text-decoration: none; }
   .announce h2 a:hover { text-decoration: underline; }
   .announce p { margin: 0 0 .6rem; }
-  .main-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 3rem; padding-top: 2.5rem; padding-bottom: 2rem; }
-  @media (max-width: 900px) { .main-grid { grid-template-columns: 1fr; } }
+  .info-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; padding-top: 1.5rem; align-items: start; }
+  @media (max-width: 1000px) { .info-grid { grid-template-columns: 1fr; } }
+  .info-grid > .card { margin-top: 0; }
+  .news-section { padding-top: 2.5rem; padding-bottom: 2rem; }
+  .news-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.5rem; }
+  @media (max-width: 800px) { .news-grid { grid-template-columns: 1fr; } }
   .about-card { padding: 0; overflow: hidden; }
   .about-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
   .about-card-body { padding: 1.1rem 1.4rem 1.25rem; }

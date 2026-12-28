@@ -14,10 +14,11 @@ export function base(): string {
 }
 
 export function createMap(el: HTMLElement) {
-  const map = L.map(el, { center: [29.6909, -95.4277], zoom: 15, minZoom: 13, maxZoom: 19, scrollWheelZoom: false });
-  const streets = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a> · Parcels: HCAD',
-    subdomains: 'abcd', maxZoom: 20,
+  const map = L.map(el, { center: [29.6909, -95.4277], zoom: 15, minZoom: 13, maxZoom: 19, zoomSnap: 0.25, zoomDelta: 1, scrollWheelZoom: false });
+  // OpenStreetMap's own tiles: no API key. (CARTO's free basemaps began requiring a key in late 2026.)
+  const streets = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · Parcels: HCAD',
+    maxZoom: 19,
   }).addTo(map);
   const satellite = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
     attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics · Parcels: HCAD', maxZoom: 19,

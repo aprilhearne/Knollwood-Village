@@ -52,6 +52,6 @@ Brays Bayou Greenway trail runs along the north side of the neighborhood: two an
 | Dues question | [treasurer@knollwoodvillage.org](mailto:treasurer@knollwoodvillage.org) |
 | Anything else | [president@knollwoodvillage.org](mailto:president@knollwoodvillage.org) |
 
-[Full list of board members, committees, and city phone numbers](/contact/).
+[Full list of board members, committees, and city phone numbers](/contact/). Board and committee seats are all volunteer positions, and we are always looking for folks to get involved.
 
 Buying or selling? [Notes for agents and title companies](/realtors/).

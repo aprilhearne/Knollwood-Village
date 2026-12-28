@@ -28,6 +28,8 @@ Static site for knollwoodvillage.org, built with Astro. Content is Markdown and 
 - Call the patrol "Smith Protective" or "Smith," not "our patrol."
 - Always write "Knollwood Village Voice Newsletter" in full. Never "the Voice." Do not say it is quarterly or published on a schedule.
 - The club dates from 1951 ("Since 1951").
+- Wherever a page describes the board, say the seats are volunteer positions and that we are always looking for folks to get involved (link to `/contact/`).
+- Dues breakdown wording: "$55 is dues and $235 is the security contribution." Not "runs the club" or "pays for the patrol."
 - Write "and," never "&," in headings and UI text (the heading font makes & look like @). Brand names like Ben & Jerry's are the exception.
 - Style: 1970s oak, dark brown, forest green, brick, harvest gold, cream. Fraunces (soft) headings, Karla body. Brick-course bands are in `global.css` (`.brick-band`, `.planter`, `.section-divider`). No decorative stripe bars or rules under headings.
 

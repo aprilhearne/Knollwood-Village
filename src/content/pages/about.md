@@ -11,6 +11,8 @@ Homes began going up in Knollwood Village in 1951, the Civic Club was establishe
 
 The Knollwood Village Civic Club (KVCC) is a voluntary, volunteer-run civic club, not a mandatory homeowners association. Funded by the annual contributions of residents, the club enforces the deed restrictions, funds the Smith Protective security patrol, maintains the esplanades and entrance signs, welcomes new residents, publishes the *Knollwood Village Voice Newsletter*, hosts neighborhood events, and represents the neighborhood with city and county officials.
 
+Every board and committee seat is a volunteer position held by a neighbor, and we are always looking for folks to get involved.
+
 - [How dues work and who has contributed](/dues/)
 - [Meet the board and get involved](/contact/)
 - [Neighborhood map](/map/)

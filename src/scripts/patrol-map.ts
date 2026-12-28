@@ -5,7 +5,8 @@ const COLORS: Record<string, string> = { 'Knollwood Village': '#4d7c55', 'Woodsi
 const el = document.getElementById('patrol-map');
 if (el) {
   const map = createMap(el);
-  map.setView([29.687, -95.431], 14);
+  // No animation here: an in-flight zoom animation would undo the fitBounds below when it finishes.
+  map.setView([29.687, -95.431], 14, { animate: false });
   fetch(`${base()}/data/patrol-neighborhoods.geojson`).then((r) => r.json()).then((fc: GeoJSON.FeatureCollection) => {
     const layer = L.geoJSON(fc, {
       style: (f) => ({ color: COLORS[(f?.properties as any).name] || '#333', weight: 2.5, fillColor: COLORS[(f?.properties as any).name] || '#999', fillOpacity: 0.35 }),

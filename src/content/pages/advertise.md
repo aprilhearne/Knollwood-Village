@@ -7,11 +7,25 @@ The *Knollwood Village Voice Newsletter* is published by the Knollwood Village C
 
 Every issue carries a message from the President, meeting information, a financial update, a security report, and community news. Advertisements help offset the cost of printing and mailing. Volunteers write, collect ads for, and publish the newsletter, so issues come out when they are ready rather than on fixed dates.
 
-## Rates
+<h2 id="rates">2027 Rates</h2>
 
-Single-issue rates are in the third column. Buy four issues up front for a 10% savings, guaranteed space, and one invoice.
+Buy four issues up front and save 10%, with guaranteed space and one invoice.
 
-<img src="/images/newsletter-ad-pricing.jpg" alt="Knollwood Village Voice Newsletter advertising rate table" />
+<div class="table-wrap">
+<table class="rates">
+<thead>
+<tr><th>Ad Size</th><th>One Issue</th><th>Four Issues, Paid Up Front</th><th>You Save</th></tr>
+</thead>
+<tbody>
+<tr><td>Full page</td><td>$250</td><td>$900</td><td>$100</td></tr>
+<tr><td>Half page</td><td>$125</td><td>$450</td><td>$50</td></tr>
+<tr><td>Quarter page</td><td>$90</td><td>$324</td><td>$36</td></tr>
+<tr><td>Eighth page (business card)</td><td>$50</td><td>$180</td><td>$20</td></tr>
+</tbody>
+</table>
+</div>
+
+Artwork dimensions for each size are listed below.
 
 ## How It Works
 

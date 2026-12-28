@@ -28,7 +28,7 @@ if (el) {
     layer?.setStyle(styleFor as any);
     layer?.eachLayer((l: any) => {
       const p = l.feature.properties; const st = p.m ? (status[p.k]?.s ?? 'none') : 'unknown';
-      l.setPopupContent(`<h4>${p.a}</h4><strong>${y}:</strong> ${label(st)}<br><span style="color:#6c7280">Think this is wrong? Email treasurer@knollwoodvillage.org.</span><br><a href="${base()}/dues/">Pay dues</a>`);
+      l.setPopupContent(`<h4>${p.a}</h4><strong>${y}:</strong> ${label(st)}<br><span style="color:#6c7280">Think this is wrong? Write to president@knollwoodvillage.org and treasurer@knollwoodvillage.org.</span><br><a href="${base()}/dues/">Pay dues</a>`);
     });
   }
 

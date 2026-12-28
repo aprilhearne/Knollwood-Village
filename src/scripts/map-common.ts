@@ -9,7 +9,8 @@ export const SECTION_LABEL = (s: string | null) => (s === 'BT2' ? 'Braes Terrace
 export const DEED_FILE = (s: string | null) => (s === 'BT2' ? 'Deed-Restrictions-Braes-Terrace-II.pdf' : s ? `Deed-Restrictions-Section-${s}.pdf` : null);
 
 export function base(): string {
-  const el = document.getElementById('map');
+  // Any map element on the page carries the site's base path (the id differs per page).
+  const el = document.querySelector<HTMLElement>('[data-base]');
   return (el?.dataset.base || '/').replace(/\/$/, '');
 }
 

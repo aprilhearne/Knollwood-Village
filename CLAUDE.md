@@ -26,6 +26,7 @@ Static site for knollwoodvillage.org, built with Astro. Content is Markdown and 
 - Dates in news frontmatter are ISO. Event times include the Central offset, e.g. `2026-10-06T18:00:00-05:00`.
 - Keep the voice plain and warm, like a neighbor, never a sales pitch. Short sentences. No HOA-speak: KVCC is a voluntary civic club.
 - Call the patrol "Smith Protective" or "Smith," not "our patrol."
+- Spell out "Houston Police Department." Never "HPD."
 - Always write "Knollwood Village Voice Newsletter" in full. Never "the Voice." Do not say it is quarterly or published on a schedule.
 - Name: write "Knollwood Village Civic Club" or "the KVCC." Never a bare "the Civic Club" or "the club."
 - The KVCC dates from 1951 ("Since 1951").

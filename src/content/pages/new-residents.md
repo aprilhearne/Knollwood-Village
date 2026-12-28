@@ -46,7 +46,7 @@ Brays Bayou Greenway trail runs along the north side of the neighborhood: two an
 |---|---|
 | Emergency | 911 |
 | Smith Protective Dispatch | [713-266-6042](tel:+17132666042) |
-| HPD non-emergency | [713-884-3131](tel:+17138843131) |
+| Houston Police Department non-emergency | [713-884-3131](tel:+17138843131) |
 | City services | 311 |
 | Building or deed question | [build@knollwoodvillage.org](mailto:build@knollwoodvillage.org) |
 | Dues question | [treasurer@knollwoodvillage.org](mailto:treasurer@knollwoodvillage.org) |

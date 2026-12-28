@@ -35,6 +35,9 @@ Static site for knollwoodvillage.org, built with Astro. Content is Markdown and 
 - Write "and," never "&," in headings and UI text (the heading font makes & look like @). Brand names like Ben & Jerry's are the exception.
 - Style: 1970s oak, dark brown, forest green, brick, harvest gold, cream. Fraunces (soft) headings, Karla body. Brick-course bands are in `global.css` (`.brick-band`, `.planter`, `.section-divider`). No decorative stripe bars or rules under headings.
 
+## Parked for later
+- Points of interest on the neighborhood map (parks, trail, signs). The marker code is still in `src/scripts/map.ts` and the list is in `src/data/pois.json`, but it is switched off because the pin locations were wrong. To bring it back, correct the coordinates and add `data-pois="true"` to the map element in `src/pages/map.astro`.
+
 ## Updating the dues map
 1. Treasurer updates the `PNP.Master` tab of `KVCC.Master.YYYY.xlsx`.
 2. Run `python3 scripts/export-dues.py path/to/KVCC.Master.YYYY.xlsx YYYY` (needs `pip install openpyxl`).

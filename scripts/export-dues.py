@@ -16,8 +16,10 @@ path, year = sys.argv[1], int(sys.argv[2])
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def norm(a):
     a = a.upper().replace('.', '').strip(); a = re.sub(r'\s+', ' ', a)
+    # Bluegate Ct and Bluegate St share house numbers (8426, 8427, 8431), so the court keeps its suffix.
+    a = a.replace('BLUEGATE CT', 'BLUEGATE COURT')
     a = re.sub(r'\b(ST|DR|CT|LN|BLVD|RD|PL)\b', '', a).strip()
-    return re.sub(r'\s+', ' ', a)
+    return re.sub(r'\s+', ' ', a).replace('BLUEGATE COURT', 'BLUEGATE CT')
 wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
 as_of = None
 if 'PNP' in wb.sheetnames:

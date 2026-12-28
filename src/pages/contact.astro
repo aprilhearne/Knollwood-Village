@@ -11,28 +11,32 @@ const latest = nl[0];
   <div class="page-head"><div class="container">
         <h1>Board, Volunteers, and Contact</h1>
     <p class="lead">Everything the KVCC does is done by volunteers who live here. This page covers who they are, how to reach them, and how to get involved.</p>
+    <p class="small jump" style="margin:.75rem 0 0"><a href="#involved">Getting involved</a> · <a href="#board">The board</a> · <a href="#committees">Committees</a> · <a href="#email-list">Who to email</a></p>
   </div></div>
 
   <div class="container page-body">
     <section class="two-col">
       <div class="prose">
         <h2 style="margin-top:0">What the Board Does</h2>
-        <p>The KVCC is a Texas nonprofit run by an elected board of resident volunteers. There is no management company and no paid staff. Every board and committee seat is a volunteer position, and we are always looking for folks to get involved. The board meets through the year and holds a resident meeting at least once a year. The board:</p>
+        <p>The KVCC is run by an elected board of resident volunteers. There is no management company and no paid staff. Every board and committee seat is a volunteer position, and we are always looking for folks to get involved. The board meets through the year and holds a resident meeting at least once a year. The board:</p>
         <ul>
           <li>Manages the Smith Protective patrol agreement and coordinates with the three neighboring civic clubs that share it</li>
           <li>Reviews building plans through the Architectural Control Committee and keeps the deed restrictions enforceable</li>
           <li>Keeps the esplanades mowed and planted and the entrance signs in good repair</li>
           <li>Collects dues and keeps the books</li>
           <li>Publishes the <em>Knollwood Village Voice Newsletter</em> and sends email alerts</li>
-          <li>Throws National Night Out, the decorating contests, and the spring festival</li>
+          <li>Throws National Night Out, the decorating contests, and other community events</li>
           <li>Represents the neighborhood with city and county officials</li>
         </ul>
-        <h2>Getting Involved</h2>
-        <p>Most roles take a few hours a month. No experience with civic clubs or nonprofits is needed, and renters are as welcome as owners. Where help is needed right now:</p>
+        <h2 id="involved">Getting Involved</h2>
+        <p>Most roles take a few hours a month, and no experience with civic clubs or nonprofits is needed. Here is how it works under the <a href={url('/docs/club/KVCC-Bylaws-2004.pdf')}>KVCC bylaws</a>:</p>
         <ul>
-          <li><strong>Vice President.</strong> The seat is open.</li>
-          <li><strong>Any committee.</strong> Architectural control, security, welcome, communications, social, and beautification all take new members.</li>
+          <li><strong>Become a member.</strong> Any household in the ten sections of Knollwood Village or in Braes Terrace II that has paid the year's dues is a member, whether you own or rent. Each property has one vote at general meetings.</li>
+          <li><strong>Come to a meeting.</strong> General meetings are open to every owner and resident. The annual meeting is in January, and that is where members elect the officers.</li>
+          <li><strong>Join a committee.</strong> This is the easiest place to start. The president appoints committee members with the board's consent, and <a href="#committees">every committee</a> takes new members.</li>
+          <li><strong>Serve on the board.</strong> The board is the four officers plus up to twenty directors from Knollwood Village and up to two from Braes Terrace II, with at least two directors from each section where possible. Officers serve one-year terms. Directors serve three-year terms; the board elects them and presents them to the members for approval at the next general meeting. Officers and directors must be resident property owners.</li>
         </ul>
+        <p>Where help is needed right now: the <strong>Vice President</strong> seat is open. The Vice President assists the President, fills in when the President is away, and sits on the Finance Committee. There is also room for more directors.</p>
         <p>Email <a href={`mailto:${site.emails.president}`}>{site.emails.president}</a> and say what you'd like to do.</p>
       </div>
       <aside class="aside">
@@ -54,7 +58,7 @@ const latest = nl[0];
     <div class="section-divider" aria-hidden="true"></div>
 
     <section>
-      <h2 style="margin-top:0">{o.year} Board</h2>
+      <h2 style="margin-top:0" id="board">{o.year} Board</h2>
       <div class="grid-2 officers">
         {o.officers.map((x) => (
           <div class="card">
@@ -67,26 +71,32 @@ const latest = nl[0];
       </div>
       <h3>Board of Directors</h3>
       <p>{o.board.join(' · ')}</p>
+    </section>
 
-      <h2>Committees</h2>
-      <div class="grid-2">
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <section id="committees">
+      <h2 style="margin-top:0">Committees</h2>
+      <p style="max-width:780px">Most of the KVCC's work happens in committees, and you do not need to be on the board to serve on one. Every committee seat is a volunteer position, and we are always looking for folks to get involved. Under the bylaws the president creates committees and appoints their members with the board's consent, and each committee should have an odd number of members, at least three.</p>
+      <div class="grid-2 committees">
         {o.committees.map((c) => (
-          <div class="committee">
+          <div class="card committee">
             <h3>{c.name}</h3>
-            <p class="small muted" style="margin:0 0 .35rem">{c.blurb}</p>
-            <p style="margin:0">{c.chair && <span><strong>{c.chair}</strong>, Chair{c.members.length ? ' · ' : ''}</span>}{c.members.join(', ')}</p>
-            {c.email && <p style="margin:.25rem 0 0"><a href={`mailto:${c.email}`}>{c.email}</a></p>}
+            <p style="margin:0 0 .6rem">{c.blurb}</p>
+            <p class="small" style="margin:0">{c.chair && <span><strong>{c.chair}</strong>, Chair{c.members.length ? ' · ' : ''}</span>}{c.members.join(', ')}</p>
+            <p class="small" style="margin:.35rem 0 0">{c.email && <a href={`mailto:${c.email}`}>{c.email}</a>}{c.email && c.link && ' · '}{c.link && <a href={url(c.link)}>{c.linkLabel}</a>}</p>
           </div>
         ))}
       </div>
+      <p style="max-width:780px;margin-top:1.5rem">The bylaws also name standing committees for restrictions enforcement; streets, easements, bridges, and drainage; legal matters; and finance. If one of those is where you would like to help, email <a href={`mailto:${site.emails.president}`}>{site.emails.president}</a>.</p>
     </section>
 
     <div class="section-divider" aria-hidden="true"></div>
 
     <section class="two-col">
       <div>
-        <h2 style="margin-top:0">Who to Email</h2>
-        <div class="table-wrap"><table>
+        <h2 style="margin-top:0" id="email-list">Who to Email</h2>
+        <div class="table-wrap"><table class="stack-sm">
           <tr><td>Anything about the KVCC or volunteering</td><td><a href={`mailto:${site.emails.president}`}>{site.emails.president}</a></td></tr>
           <tr><td>Dues and payments</td><td><a href={`mailto:${site.emails.treasurer}`}>{site.emails.treasurer}</a></td></tr>
           <tr><td>Building plans, fences, sheds, deed restrictions</td><td><a href={`mailto:${site.emails.build}`}>{site.emails.build}</a></td></tr>
@@ -101,10 +111,10 @@ const latest = nl[0];
         </table></div>
 
         <h2>Useful Phone Numbers</h2>
-        <div class="table-wrap"><table>
+        <div class="table-wrap"><table class="stack-sm">
           {site.phones.map((ph) => <tr><td>{ph.label}</td><td><a href={`tel:${ph.tel}`}>{ph.value}</a>{ph.email && <span> · <a href={`mailto:${ph.email}`}>{ph.email}</a></span>}</td></tr>)}
         </table></div>
-        <p class="small">City of Houston services (nuisance violations, water and sewer repairs, heavy trash, streetlights, potholes): call <strong>311</strong> or use <a href="https://www.houstontx.gov/311/">houstontx.gov/311</a>.</p>
+        <p class="small">City of Houston services (nuisance violations, water and sewer repairs, heavy trash, streetlights, potholes): call <strong>311</strong> or use <a href="https://311.houstontx.gov/">311.houstontx.gov</a>.</p>
       </div>
       <aside class="aside">
         <div class="card" id="email">
@@ -118,6 +128,7 @@ const latest = nl[0];
 <style>
   .officers .card + .card { margin-top: 0; }
   .name { font-family: var(--font-serif); font-variation-settings: "SOFT" 100; font-size: 1.3rem; color: var(--brown); }
-  .committee { padding: 1rem 0; border-bottom: 1px solid var(--line); }
-  .committee h3 { margin: 0 0 .25rem; font-size: 1.1rem; }
+  .committees .card + .card { margin-top: 0; }
+  .committee { border-top: 5px solid var(--gold); }
+  .committee h3 { margin: 0 0 .4rem; font-size: 1.15rem; }
 </style>

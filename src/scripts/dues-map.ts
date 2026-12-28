@@ -36,6 +36,7 @@ if (el) {
     parcels = fc;
     idx.years.forEach((y: number) => { const o = document.createElement('option'); o.value = String(y); o.textContent = String(y); sel.appendChild(o); });
     layer = L.geoJSON(parcels, {
+      filter: (f) => !(f.properties as any).x,
       style: styleFor as any,
       onEachFeature: (f, l) => {
         l.bindPopup('');

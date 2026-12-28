@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
+import EmailSignup from '../components/EmailSignup.astro';
 import { getCollection, render } from 'astro:content';
 export async function getStaticPaths() {
   const pages = await getCollection('pages');
@@ -8,8 +9,11 @@ export async function getStaticPaths() {
 }
 const { page } = Astro.props;
 const { Content } = await render(page);
+// A page can place the email signup form inline by including <div data-signup></div> in its Markdown.
+const parts = (page.rendered?.html ?? '').split(/<div data-signup(?:="")?><\/div>/);
+const inlineSignup = parts.length === 2;
 ---
 <Base title={page.data.title} description={page.data.description}>
   <PageHead title={page.data.title} lead={page.data.description} />
-  <div class="container page-body"><article class="prose"><Content /></article></div>
+  <div class="container page-body"><article class="prose">{inlineSignup ? (<Fragment><Fragment set:html={parts[0]} /><div class="card card-green signup-inline" id="email"><EmailSignup compact /></div><Fragment set:html={parts[1]} /></Fragment>) : <Content />}</article></div>
 </Base>

@@ -25,7 +25,7 @@ const sections = [
         </div>
         <h2 id="steps">The Process</h2>
         <ol class="steps">
-          <li><strong>Read the <a href="#faqs">FAQs</a>.</strong> They answer most questions about setbacks, easements, sheds, fences, and stories.</li>
+          <li><strong>Read the <a href="#faqs">FAQs</a>.</strong> They answer most questions about setbacks, easements, sheds, fences, stories, and city sight-line rules.</li>
           <li><strong>Review the <a href={url('/docs/acc/Guideline-for-Multi-Story-Residences-2020.pdf')}>Guideline for Multi-Story Residences</a></strong> if your project adds a second story. It does not apply to Section 8 or Braes Terrace II. Section 8 has its own <a href={url('/docs/acc/Building-Guidelines-Section-8.pdf')}>building guidelines</a>.</li>
           <li><strong><a href="#sections">Find your section on the map</a> and read its deed restrictions.</strong> Restrictions for all sections except Section 8 are similar but differ slightly, so always read your own.</li>
           <li><strong>Submit the right request:</strong> a <a href="#standard">standard request</a> (fence, shed, front-of-home change, no fee) or a <a href="#new-construction">new construction or addition request</a> (full plan review, fee applies).</li>
@@ -46,7 +46,7 @@ const sections = [
           <li>Read the <a href="#faqs">FAQs</a> and the <a href="#sections">deed restrictions</a> for your section.</li>
           <li>Download the <a href={url('/docs/acc/Plan-Approval-Submission-Form.pdf')}>Plan Approval Submission Form</a> (<a href={url('/docs/acc/Plan-Approval-Submission-Form.docx')}>Word version</a>) and complete the top half.</li>
           <li>Download and print the <a href={url('/docs/acc/Construction-Site-Guidelines-and-Pledge.pdf')}>KVCC Construction Site Guidelines and Pledge of Maintenance</a>. The homeowner <strong>and</strong> the contractor or builder must review and sign it.</li>
-          <li><strong>Pay the ACC review fee</strong> using the form at right. New construction $250. Additions $150. Questions and all other submissions are free. The fee offsets the KVCC's review costs and is not tax deductible.</li>
+          <li><strong>Pay the ACC review fee</strong> using the <a href="#fee">review fee form on this page</a>. New construction $250. Additions $150. Questions and all other submissions are free. The fee offsets the KVCC's review costs and is not tax deductible.</li>
           <li>Email <a href={`mailto:${site.emails.build}`}>{site.emails.build}</a> with these scanned attachments:
             <ol>
               <li>Completed Plan Approval Submission Form</li>
@@ -90,7 +90,7 @@ const sections = [
     <div class="section-divider" aria-hidden="true"></div>
 
     <h2 id="sections" style="margin-top:0">Find Your Section</h2>
-    <p>Type your address or click your lot. Each lot links to the deed restrictions that apply to it.</p>
+    <p>Type your address or tap your lot. Each lot links to the deed restrictions that apply to it.</p>
     <div class="map-wrap">
       <div class="map-tools"><input id="addr-search" type="search" placeholder="Search an address, e.g. 3018 Linkwood" aria-label="Search address" autocomplete="off" /><div id="addr-results" class="results" hidden></div></div>
       <div id="map" class="map" data-mode="sections" data-base={import.meta.env.BASE_URL}></div>
@@ -118,7 +118,7 @@ const sections = [
         </ul>
       </div>
     </div>
-    <details style="margin-top:1rem"><summary class="small">Original section map (image)</summary><img src={url('/images/knollwood-section-map.png')} alt="Knollwood Village section map with lots colored by section" style="margin-top:1rem;max-width:720px" /></details>
+    <details style="margin-top:1rem"><summary class="small">Original section map (image)</summary><img src={url('/images/knollwood-section-map.png')} alt="Knollwood Village section map with lots colored by section" style="margin-top:1rem;width:100%;max-width:720px" /></details>
 
     <div class="section-divider" aria-hidden="true"></div>
 
@@ -138,6 +138,19 @@ const sections = [
       <details><summary>How can I tell if my property is in the floodplain?</summary><div>Type your address into the <a href="https://msc.fema.gov/">FEMA flood map</a>. Zone AE is considered floodplain, and any new construction or addition there must be elevated above the base flood elevation.</div></details>
       <details><summary>Can I install a fence in the front of my home?</summary><div>Texas law changed in 2021 (effective 2022) regarding front-yard fences and other residential security measures. See the KVCC's <a href={url('/docs/deeds/Front-Fence-Guideline-2022.pdf')}>Front Fence Guideline</a> and the <a href={url('/docs/acc/Residential-Security-Measures-Guidelines-2022.pdf')}>Residential Security Measures Guidelines</a>.</div></details>
       <details><summary>How tall a fence can I build?</summary><div>The deed restrictions do not address fence height. The City of Houston requires an engineer's seal and a permit for any fence taller than 8 feet above adjacent grade, or for any brick or masonry wall taller than 4 feet.</div></details>
+      <details id="sight-lines"><summary>What are the city's rules on plants, fences, and lines of sight for drivers?</summary><div>
+        <p>These are City of Houston rules, not KVCC rules, and the city enforces them. This is a plain summary, so check the linked city pages before you plant or build.</p>
+        <ul>
+          <li><strong>Street corners.</strong> The city code defines a "visibility triangle" at every intersection. It runs 25 feet back from the corner along the curb of a local street, and 45 feet along a major thoroughfare. Nothing in that triangle should block the view between 30 inches and 7 feet off the ground. The city's planting standard there is shrubs no taller than 30 inches and tree limbs trimmed up to at least 7 feet. (<a href="https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=COOR_CH33PLDE_ARTVTRSHSCFE_DIV1GE_S33-101DEFIAP">Code of Ordinances, Sections 33-101 and 33-129</a>.) That planting standard is written for new commercial and multifamily sites, not existing homes, but it is the city's own measure and a good one to follow on a corner lot.</li>
+          <li><strong>Anything that blocks a driver's view.</strong> If a tree, shrub, or hedge in the street right-of-way interferes with drivers' vision, the city's traffic engineer can have it trimmed or removed (Section 45-17).</li>
+          <li><strong>Buildings on corner lots.</strong> A building may not sit inside the triangle measured 15 feet along each street's right-of-way line from the corner (Section 42-161).</li>
+          <li><strong>Driveways.</strong> Where an exit driveway crosses a city-required sidewalk, the code protects a small buffer, 14 feet along the sidewalk and 6 feet along the driveway. Planting or building anything there between 24 inches and 8 feet tall needs city approval. Obstructions permitted before October 2020 are exempt (Section 40-32).</li>
+          <li><strong>Sidewalks.</strong> Owners and occupants must keep tree limbs that hang over the sidewalk at least 8 feet above the ground (Section 40-14).</li>
+          <li><strong>The strip by the curb and the esplanades.</strong> The ground between your property line and the street, and the esplanades, are city right-of-way, and the Parks and Recreation Department has authority over the trees, shrubs, and plants there (Section 32-6). Planting, trimming, or removing a street tree takes written permission from the parks director, and removing any tree on city property takes a permit from <a href="https://www.houstonpermittingcenter.org/urban-forestry">Urban Forestry</a>. The city's approved street tree and shrub lists are on the <a href="https://www.houstontx.gov/planning/developregs/tree-shrub">Tree and Shrub Ordinance page</a>.</li>
+          <li><strong>To report a blocked view.</strong> File a request with <a href="https://311portal.houstontx.gov/">Houston 311</a> or call 311. Choose "Tree Trim" for overgrown trees or shrubs, or "Traffic Safety" for poor visibility at an intersection.</li>
+        </ul>
+        <p>The deed restrictions for your section may add their own limits, such as building setback lines. <a href="#sections">Find your section</a>.</p>
+      </div></details>
       <details><summary>What's up with the sidewalks?</summary><div><a href={url('/docs/acc/Whats-Up-With-Sidewalks.pdf')}>Here is the deal</a> on sidewalks in Knollwood Village.</div></details>
       <details><summary>How do I find out if construction in the neighborhood was submitted and approved?</summary><div>Email <a href={`mailto:${site.emails.build}`}>{site.emails.build}</a> and we will let you know.</div></details>
     </div>

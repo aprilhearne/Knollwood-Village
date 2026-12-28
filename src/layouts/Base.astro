@@ -38,5 +38,22 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <slot />
   </main>
   <Footer />
+  <script is:inline>
+    /* Links to other websites and to documents (PDF, Word) open in a new tab. Page-to-page links stay in the same tab. */
+    (function () {
+      function mark(a) {
+        var h = a.getAttribute('href') || '';
+        if (!h || h.charAt(0) === '#' || /^(mailto|tel):/i.test(h)) return;
+        var external = a.host && a.host !== location.host;
+        var file = /\.(pdf|docx?|xlsx?)$/i.test(a.pathname || '');
+        if (external || file) { a.target = '_blank'; a.rel = 'noopener'; }
+      }
+      document.querySelectorAll('a[href]').forEach(mark);
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (a) mark(a);
+      }, true);
+    })();
+  </script>
 </body>
 </html>

@@ -3,8 +3,6 @@ title: "For Title Companies and Real Estate Agents"
 description: "Knollwood Village has no mandatory HOA. There are no resale certificates, no transfer fees, no mandatory assessments, and no liens for dues. Deed restrictions do apply."
 ---
 
-We get the same questions from closers and agents every week, so here are the answers in one place.
-
 ## The Short Version
 
 **Knollwood Village Civic Club is a voluntary civic club, not a mandatory homeowners association.** Membership and dues are optional. The KVCC does not have the authority to assess, lien, or foreclose, and no dues obligation runs with the property.

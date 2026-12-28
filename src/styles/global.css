@@ -143,3 +143,18 @@ form.stack input:focus { outline: 2px solid var(--gold); border-color: var(--gre
 .strip-inner { display: flex; gap: 1.5rem; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: .8rem 1.25rem; }
 .strip-label { font-weight: 700; color: var(--brown); margin-right: .5rem; }
 .strip .tel { color: var(--brown); font-size: 1.35rem; }
+
+/* Phone layout */
+main { overflow-wrap: break-word; }
+.two-col > *, .grid-2 > *, .footer-grid > *, .info-grid > *, .lead-grid > * { min-width: 0; }
+.prose figure { margin: 1rem 0; max-width: 100%; overflow-x: auto; }
+.prose a, td a, dd a { overflow-wrap: anywhere; }
+.map-legend summary { cursor: pointer; font-weight: 700; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.map-legend details[open] summary { margin-bottom: .35rem; }
+.map-legend h5 { display: none; }
+@media (max-width: 640px) {
+  .jump a { padding: .35rem 0; }
+  .stack-sm td, .stack-sm th { display: block; width: auto !important; border-bottom: 0; padding: 0 0 .1rem; }
+  .stack-sm tr { display: block; padding: .6rem 0; border-bottom: 1px solid var(--line); }
+  .stack-sm td:first-child { font-weight: 700; color: var(--brown); }
+}

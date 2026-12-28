@@ -1,18 +1,107 @@
 {
   "year": 2026,
   "officers": [
-    { "role": "President", "name": "April Hearne", "email": "president@knollwoodvillage.org" },
-    { "role": "Vice President", "name": "Open position", "note": "We're looking for neighbors interested in getting involved.", "email": "president@knollwoodvillage.org" },
-    { "role": "Treasurer", "name": "Michelle Jarrell", "email": "treasurer@knollwoodvillage.org" },
-    { "role": "Secretary", "name": "Laura Ferro", "email": "secretary@knollwoodvillage.org" }
+    {
+      "role": "President",
+      "name": "April Hearne",
+      "email": "president@knollwoodvillage.org"
+    },
+    {
+      "role": "Vice President",
+      "name": "Open position",
+      "note": "We're looking for neighbors interested in getting involved.",
+      "email": "president@knollwoodvillage.org"
+    },
+    {
+      "role": "Treasurer",
+      "name": "Michelle Jarrell",
+      "email": "treasurer@knollwoodvillage.org"
+    },
+    {
+      "role": "Secretary",
+      "name": "Laura Ferro",
+      "email": "secretary@knollwoodvillage.org"
+    }
   ],
-  "board": ["Laura Ferro", "April Hearne", "Grant Heemer", "Michelle Jarrell", "David Meinert", "Gautam Mukherjee", "Cheryl O'Brien", "Joe Powers", "Scott Rose", "Joel Shields", "Mary Ann Shields", "Leslie Swain", "David Wood"],
+  "board": [
+    "Laura Ferro",
+    "April Hearne",
+    "Grant Heemer",
+    "Michelle Jarrell",
+    "David Meinert",
+    "Gautam Mukherjee",
+    "Cheryl O'Brien",
+    "Joe Powers",
+    "Scott Rose",
+    "Joel Shields",
+    "Mary Ann Shields",
+    "Leslie Swain",
+    "David Wood"
+  ],
   "committees": [
-    { "name": "Architectural Control (ACC)", "chair": "Joe Powers", "members": ["Brent Nyquist", "Bev Blackwood", "Reed Hablinski", "Parul Vyas", "Randall Gay"], "email": "build@knollwoodvillage.org", "blurb": "Reviews building plans for compliance with the deed restrictions." },
-    { "name": "Security", "chair": "David Wood", "members": [], "email": "security@knollwoodvillage.org", "blurb": "Manages the Smith Protective patrol contract and security communications." },
-    { "name": "Welcome", "chair": "Mary & Joel Shields", "members": [], "email": "welcome@knollwoodvillage.org", "blurb": "Greets new residents and answers newcomer questions." },
-    { "name": "Communications", "chair": null, "members": ["Scott Rose (website, advertising)", "April Hearne (newsletter)"], "email": "advertise@knollwoodvillage.org", "blurb": "Website, the Knollwood Village Voice Newsletter, and email alerts." },
-    { "name": "Social", "chair": null, "members": ["Bevin Barrett", "Katy Butterwick", "Charmaine Jackson"], "email": "social@knollwoodvillage.org", "blurb": "National Night Out, decorating contests, the spring festival, and more." },
-    { "name": "Beautification and Landscaping", "chair": "Scott Rose", "members": [], "email": null, "blurb": "Esplanades, entrance signs, and neighborhood landscaping." }
+    {
+      "name": "Architectural Control (ACC)",
+      "chair": "Joe Powers",
+      "members": [
+        "Brent Nyquist",
+        "Bev Blackwood",
+        "Reed Hablinski",
+        "Parul Vyas",
+        "Randy Gay"
+      ],
+      "email": "build@knollwoodvillage.org",
+      "blurb": "Reviews plans for new construction, additions, fences, and sheds against the deed restrictions for your section. The bylaws make this a standing committee and call for an appeal to the board when a ruling is disputed.",
+      "link": "/build/",
+      "linkLabel": "Building and deeds"
+    },
+    {
+      "name": "Security",
+      "chair": "David Wood",
+      "members": [],
+      "email": "security@knollwoodvillage.org",
+      "blurb": "Manages the agreement with Smith Protective, which Knollwood Village shares with the Woodside, Westridge, and Linkwood civic clubs, and sends security updates to residents.",
+      "link": "/security/",
+      "linkLabel": "Security"
+    },
+    {
+      "name": "Welcome",
+      "chair": "Mary and Joel Shields",
+      "members": [],
+      "email": "welcome@knollwoodvillage.org",
+      "blurb": "Greets new residents and answers newcomer questions. In the bylaws this is the Membership, Telephone, and Welcoming Committee.",
+      "link": "/new-residents/",
+      "linkLabel": "New Resident Guide"
+    },
+    {
+      "name": "Communications",
+      "chair": null,
+      "members": [
+        "April Hearne (newsletter)"
+      ],
+      "email": "advertise@knollwoodvillage.org",
+      "blurb": "Keeps up this website, puts out the Knollwood Village Voice Newsletter, sends the neighborhood emails, and handles newsletter advertising.",
+      "link": "/news/#newsletters",
+      "linkLabel": "Newsletter archive"
+    },
+    {
+      "name": "Social",
+      "chair": null,
+      "members": [
+        "Bevin Barrett",
+        "Katy Butterwick",
+        "Charmaine Jackson"
+      ],
+      "email": "social@knollwoodvillage.org",
+      "blurb": "Plans National Night Out, the Halloween and holiday decorating contests, and other community events.",
+      "link": "/news/",
+      "linkLabel": "News and events"
+    },
+    {
+      "name": "Beautification and Landscaping",
+      "chair": "Scott Rose",
+      "members": [],
+      "email": null,
+      "blurb": "Looks after the esplanades, the entrance signs, and neighborhood landscaping. In the bylaws this is the Garden and Beautification Committee."
+    }
   ]
 }

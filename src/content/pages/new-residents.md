@@ -11,27 +11,29 @@ Knollwood Village funds a **Smith Protective Services** patrol, shared with thre
 
 ## 2. Join the Email List
 
-The board's email list is how you'll hear about security alerts, meetings, and events. [Sign up here](/contact/#email). It takes a minute and we never share your information.
+The board's email list is how you'll hear about security alerts, meetings, and events. Sign up here. It takes a minute and we never share your information.
+
+<div data-signup></div>
 
 ## 3. Pay Your Dues
 
-The KVCC is a voluntary civic club, not a mandatory HOA. There is no automatic assessment and nothing is filed against your property. The patrol, deed enforcement, esplanades, newsletter, and events exist only because neighbors choose to pay. [Dues are $290 a year](/dues/), and Zelle is free. Renters, please ask your landlord to contribute.
+The KVCC is a voluntary civic club, not a mandatory HOA. There is no automatic assessment and nothing is filed against your property. The patrol, deed enforcement, esplanades, newsletter, and events exist only because neighbors choose to pay. [Dues are $290 a year](/dues/).
 
 ## 4. Know the Deed Restrictions
 
-Knollwood Village is deed-restricted, and Architectural Control Committee (ACC) approval is required before any work that changes the size, shape, or exterior of your home, and for fences and sheds. [Find your section on the map](/build/#sections) and read the restrictions before you plan a project. Painting, roofing, pools, and landscaping generally don't need approval.
+Knollwood Village is deed-restricted, and Architectural Control Committee (ACC) approval is required before work that changes the size or shape of your home, and for fences, storage sheds, and changes to the front of the home. [Find your section on the map](/build/#sections) and read the restrictions before you plan a project. Painting, roofing, pools, and landscaping generally don't need approval.
 
-## 5. Trash and Recycling
+## 5. Trash, Recycling, and City Services
 
-- **Regular trash and recycling** are collected by the City of Houston. Look up your schedule at [houstontx.gov/solidwaste](https://www.houstontx.gov/solidwaste/).
-- **Heavy trash** is the **third Monday of each month**, alternating between tree waste and junk waste.
-- City services (missed pickup, streetlight out, potholes, water leaks, nuisance complaints): call **311** or use [houstontx.gov/311](https://www.houstontx.gov/311/).
+- **Trash and recycling** are collected by the City of Houston. The city's free **HTX Collects** app shows your collection days, sends reminders, and alerts you when pickup is delayed. Its Waste Wizard tells you how to get rid of just about anything. Search your app store for "HTX Trash and Recycling," or read [about HTX Collects](https://www.houstontx.gov/solidwaste/htxcollects).
+- **Heavy trash** is collected every other month, in the even-numbered months. Each address is assigned a day, so look yours up in the app or on the city's [heavy trash page](https://www.houstontx.gov/solidwaste/heavytrash).
+- **For most problems, start with 311.** A missed pickup, a streetlight out, a pothole, a water leak, an overgrown lot, a tree blocking a sidewalk or a driver's view: the city handles all of these. Call **311** (or 713-837-0311), use the Houston 311 app, or file a request at [311.houstontx.gov](https://311.houstontx.gov/). You can check the status of a request online.
 
 ## 6. Meet Your Neighbors
 
 - **National Night Out**, the first Tuesday in October.
 - **Halloween and holiday decorating contests.**
-- The **annual resident meeting**, usually in January, and a spring festival.
+- The **annual resident meeting**, usually in January, and other community events.
 - The **Welcome Committee** ([welcome@knollwoodvillage.org](mailto:welcome@knollwoodvillage.org)) will happily answer newcomer questions.
 
 Check [News and Events](/news/) for dates and the newsletter archive.

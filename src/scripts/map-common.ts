@@ -5,7 +5,7 @@ export const SECTION_COLORS: Record<string, string> = {
   '1': '#f2e394', '2': '#7fd38a', '3': '#5fd6e0', '4': '#c9c9c9', '5': '#e07ae0', '6': '#f5e04a',
   '7': '#f2a33a', '8': '#f3b6b6', '9': '#b9b3e6', '10': '#8fd9a8', 'BT2': '#b8e6f5',
 };
-export const SECTION_LABEL = (s: string | null) => (s === 'BT2' ? 'Braes Terrace II' : s ? `Section ${s}` : 'Outside a KV section');
+export const SECTION_LABEL = (s: string | null) => (s === 'BT2' ? 'Braes Terrace II' : s ? `Section ${s}` : 'Not in a KVCC deed restriction section');
 export const DEED_FILE = (s: string | null) => (s === 'BT2' ? 'Deed-Restrictions-Braes-Terrace-II.pdf' : s ? `Deed-Restrictions-Section-${s}.pdf` : null);
 
 export function base(): string {
@@ -71,7 +71,9 @@ export function attachSearch(map: L.Map, layer: L.GeoJSON, features: GeoJSON.Fea
 
 export function legendControl(html: string, position: L.ControlPosition = 'bottomright') {
   const c = new L.Control({ position });
-  c.onAdd = () => { const d = L.DomUtil.create('div', 'map-legend'); d.innerHTML = html; L.DomEvent.disableClickPropagation(d); return d; };
+  c.onAdd = () => { const d = L.DomUtil.create('div', 'map-legend');
+    // Collapsible so it does not cover the map on phones; starts open on wider screens.
+    d.innerHTML = `<details${window.innerWidth > 640 ? ' open' : ''}><summary>Legend</summary>${html}</details>`; L.DomEvent.disableClickPropagation(d); return d; };
   return c;
 }
 

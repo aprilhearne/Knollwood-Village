@@ -1,0 +1,128 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { url } from '../lib/url';
+import site from '../data/site.json';
+
+const facts = [
+  { n: '1951', t: 'First homes built, and the KVCC founded' },
+  { n: '624', t: 'Homes' },
+  { n: '11', t: 'Deed restriction sections: Sections 1 through 10 and Braes Terrace II' },
+  { n: '4', t: 'Neighborhoods sharing one Smith Protective patrol' },
+];
+const does = [
+  { t: 'Deed Restrictions', d: 'Enforces the deed restrictions and reviews building plans through the Architectural Control Committee.', href: '/build/', l: 'Building and deeds' },
+  { t: 'Smith Protective', d: 'Funds the Smith Protective security patrol, shared with the Woodside, Westridge, and Linkwood civic clubs.', href: '/security/', l: 'Security' },
+  { t: 'Esplanades and Entrance Signs', d: 'Maintains the esplanades and the entrance signs.' },
+  { t: 'New Residents', d: 'Welcomes new residents to the neighborhood.', href: '/new-residents/', l: 'New Resident Guide' },
+  { t: 'Newsletter', d: 'Publishes the Knollwood Village Voice Newsletter.', href: '/news/#newsletters', l: 'Newsletter archive' },
+  { t: 'Events', d: 'Hosts neighborhood events like National Night Out and the decorating contests.', href: '/news/', l: 'News and events' },
+  { t: 'City and County', d: 'Represents the neighborhood with city and county officials.' },
+];
+const history = [
+  { y: '1951', t: 'The first homes go up in Knollwood Village, and neighbors establish the Knollwood Village Civic Club the same year.' },
+  { y: '1954', t: 'All of the sections that make up the neighborhood are in place.' },
+  { y: '2026', t: 'Knollwood Village joins the Woodside, Westridge, and Linkwood civic clubs to share one Smith Protective patrol.' },
+];
+---
+<Base title="About Knollwood Village" description="An established neighborhood of 624 homes in the heart of Houston, inside Loop 610, with a volunteer civic club since 1951.">
+  <PageHead title="About Knollwood Village" lead="An established neighborhood of 624 homes in the heart of Houston, inside Loop 610, with a volunteer civic club since 1951." />
+
+  <div class="container page-body">
+    <section class="intro">
+      <div class="intro-text">
+        <div class="eyebrow">Since 1951</div>
+        <h2 style="margin-top:0">The Neighborhood</h2>
+        <p class="lead">Homes began going up in Knollwood Village in 1951, the Knollwood Village Civic Club (KVCC) was established the same year, and all of the sections that make up the neighborhood were in place by 1954.</p>
+        <p>Today it is an established neighborhood of 624 homes bounded by Kirby Drive, Main Street, Stella Link Road, and South Braeswood along Brays Bayou.</p>
+        <p><a class="btn btn-outline btn-sm" href={url('/map/')}>See the Neighborhood Map</a></p>
+      </div>
+      <figure class="intro-photo">
+        <img src={url('/images/about/knollwood-sign.jpg')} alt="Knollwood Village entrance sign, brick columns under live oaks" />
+      </figure>
+    </section>
+  </div>
+
+  <section class="facts" aria-label="Knollwood Village at a glance">
+    <div class="container facts-grid">
+      {facts.map((f) => (
+        <div class="fact"><div class="fact-n">{f.n}</div><div class="fact-t">{f.t}</div></div>
+      ))}
+    </div>
+  </section>
+
+  <div class="container page-body">
+    <section class="kvcc">
+      <div class="kvcc-head">
+        <h2 style="margin-top:0">The KVCC</h2>
+        <p>The KVCC is a voluntary, volunteer-run civic club, not a mandatory homeowners association. It is funded by the annual contributions of residents.</p>
+        <p>Every board and committee seat is a volunteer position held by a neighbor, and we are always looking for folks to get involved.</p>
+        <p class="kvcc-links"><a class="btn btn-primary btn-sm" href={url('/contact/')}>Meet the Board and Get Involved</a> <a class="btn btn-outline btn-sm" href={url('/dues/')}>How Dues Work</a></p>
+      </div>
+      <dl class="does">
+        {does.map((x) => (
+          <div class="does-row">
+            <dt>{x.t}</dt>
+            <dd>{x.d}{x.href && <span> <a href={url(x.href)}>{x.l}</a></span>}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section class="photos">
+      <figure><img src={url('/images/hero-bayou.jpg')} alt="Sunset over Brays Bayou at the edge of Knollwood Village" loading="lazy" /><figcaption>Sunset over Brays Bayou at the edge of the neighborhood.</figcaption></figure>
+      <figure><img src={url('/images/hero-bayou-bridge.jpg')} alt="A footbridge over Brays Bayou at sunset" loading="lazy" /><figcaption>A footbridge over Brays Bayou.</figcaption></figure>
+    </section>
+
+    <section class="history">
+      <h2>A Short History</h2>
+      <ol class="timeline">
+        {history.map((h) => (
+          <li><div class="tl-year">{h.y}</div><p>{h.t}</p></li>
+        ))}
+      </ol>
+    </section>
+  </div>
+</Base>
+<style>
+  .intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 2.5rem; align-items: center; }
+  .intro-photo { margin: 0; }
+  .intro-photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); border: 6px solid var(--white); outline: 1px solid var(--line); }
+  .facts { background: var(--brown); color: var(--cream); margin-top: 3rem; }
+  .facts-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; padding-top: 2.25rem; padding-bottom: 2.25rem; }
+  .fact { border-left: 3px solid var(--gold); padding-left: 1rem; }
+  .fact-n { font-family: var(--font-serif); font-variation-settings: "SOFT" 100; font-size: 2.75rem; line-height: 1; color: var(--gold); font-weight: 600; }
+  .fact-t { margin-top: .5rem; font-size: .95rem; line-height: 1.4; }
+  .kvcc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 3rem; align-items: start; padding-top: 1rem; }
+  .kvcc-head { position: sticky; top: 1rem; background: var(--green-soft); border: 1px solid #c9d3b4; border-radius: var(--radius); padding: 1.5rem 1.6rem; }
+  .kvcc-links { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 0; }
+  .does { margin: 0; }
+  .does-row { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); gap: 1.25rem; padding: 1rem 0; border-top: 1px solid var(--line); }
+  .does-row:last-child { border-bottom: 1px solid var(--line); }
+  .does dt { font-family: var(--font-serif); font-variation-settings: "SOFT" 100; font-size: 1.1rem; color: var(--brown); font-weight: 600; }
+  .does dd { margin: 0; }
+  .does dd a { font-weight: 700; white-space: nowrap; }
+  .photos { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 1.5rem; margin-top: 3.5rem; }
+  .photos figure { margin: 0; }
+  .photos img { display: block; width: 100%; height: 340px; object-fit: cover; border-radius: var(--radius); }
+  .photos figcaption { font-size: .9rem; color: var(--muted); margin-top: .5rem; }
+  .history { margin-top: 3rem; }
+  .timeline { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; border-top: 3px solid var(--brown); }
+  .timeline li { position: relative; padding-top: 1.5rem; }
+  .timeline li::before { content: ""; position: absolute; top: -10px; left: 0; width: 17px; height: 17px; border-radius: 50%; background: var(--gold); border: 3px solid var(--cream); }
+  .tl-year { font-family: var(--font-serif); font-variation-settings: "SOFT" 100; font-size: 1.75rem; color: var(--green); font-weight: 600; line-height: 1; }
+  .timeline p { margin: .5rem 0 0; }
+  @media (max-width: 900px) {
+    .intro, .kvcc { grid-template-columns: 1fr; gap: 1.75rem; }
+    .kvcc-head { position: static; }
+    .facts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .does-row { grid-template-columns: 1fr; gap: .25rem; }
+    .photos { grid-template-columns: 1fr; }
+    .photos img { height: 230px; }
+    .timeline { grid-template-columns: 1fr; gap: 0; border-top: 0; border-left: 3px solid var(--brown); margin-left: .5rem; }
+    .timeline li { padding: 0 0 1.5rem 1.5rem; }
+    .timeline li::before { top: 4px; left: -10px; }
+  }
+</style>

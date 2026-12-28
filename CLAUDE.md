@@ -33,7 +33,7 @@ Static site for knollwoodvillage.org, built with Astro. Content is Markdown and 
 - Wherever a page describes the board, say the seats are volunteer positions and that we are always looking for folks to get involved (link to `/contact/`).
 - Dues breakdown wording: "$55 is dues and $235 is the security contribution." Not "runs the club" or "pays for the patrol."
 - Write "and," never "&," in headings and UI text (the heading font makes & look like @). Brand names like Ben & Jerry's are the exception.
-- Style: 1970s oak, dark brown, forest green, brick, harvest gold, cream. Fraunces (soft) headings, Karla body. Brick-course bands are in `global.css` (`.brick-band`, `.planter`, `.section-divider`). No decorative stripe bars or rules under headings.
+- Style: 1970s oak, dark brown, forest green, brick, harvest gold, on a light stone page background (`--cream: #f1efea`, chosen by April in place of the earlier tan). Fraunces (soft) headings, Karla body. Brick-course bands are in `global.css` (`.brick-band`, `.planter`, `.section-divider`). No decorative stripe bars or rules under headings.
 
 ## Parked for later
 - Points of interest on the neighborhood map (parks, trail, signs). The marker code is still in `src/scripts/map.ts` and the list is in `src/data/pois.json`, but it is switched off because the pin locations were wrong. To bring it back, correct the coordinates and add `data-pois="true"` to the map element in `src/pages/map.astro`.

@@ -5,11 +5,11 @@ description: "An established neighborhood of 624 homes in the heart of Houston, 
 
 <img src="/images/hero-bayou.jpg" alt="Sunset over Brays Bayou at the edge of Knollwood Village" />
 
-Homes began going up in Knollwood Village in 1951, the Civic Club was established the same year, and all of the sections that make up the neighborhood were in place by 1954. Today it is an established neighborhood of 624 homes bounded by Kirby Drive, Main Street, Stella Link Road, and South Braeswood along Brays Bayou.
+Homes began going up in Knollwood Village in 1951, the Knollwood Village Civic Club (KVCC) was established the same year, and all of the sections that make up the neighborhood were in place by 1954. Today it is an established neighborhood of 624 homes bounded by Kirby Drive, Main Street, Stella Link Road, and South Braeswood along Brays Bayou.
 
-## The Civic Club
+## The KVCC
 
-The Knollwood Village Civic Club (KVCC) is a voluntary, volunteer-run civic club, not a mandatory homeowners association. Funded by the annual contributions of residents, the club enforces the deed restrictions, funds the Smith Protective security patrol, maintains the esplanades and entrance signs, welcomes new residents, publishes the *Knollwood Village Voice Newsletter*, hosts neighborhood events, and represents the neighborhood with city and county officials.
+The KVCC is a voluntary, volunteer-run civic club, not a mandatory homeowners association. Funded by the annual contributions of residents, the KVCC enforces the deed restrictions, funds the Smith Protective security patrol, maintains the esplanades and entrance signs, welcomes new residents, publishes the *Knollwood Village Voice Newsletter*, hosts neighborhood events, and represents the neighborhood with city and county officials.
 
 Every board and committee seat is a volunteer position held by a neighbor, and we are always looking for folks to get involved.
 

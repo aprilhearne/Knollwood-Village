@@ -40,7 +40,7 @@ import site from '../../data/site.json';
         </div>
         <div class="card" style="margin-top:1.25rem">
           <h3>PayPal, Venmo, or Debit or Credit Card</h3>
-          <p>No PayPal account needed. Card payments cost the club about $12 in fees on a ${site.duesAmount} payment, so please consider contributing <strong>${site.duesWithFees}</strong> to cover them.</p>
+          <p>No PayPal account needed. Card payments cost the KVCC about $12 in fees on a ${site.duesAmount} payment, so please consider contributing <strong>${site.duesWithFees}</strong> to cover them.</p>
           <div id={`paypal-container-${site.paypal.duesHostedButtonId}`}></div>
           <script is:inline src={`https://www.paypal.com/sdk/js?client-id=${site.paypal.clientId}&components=hosted-buttons&enable-funding=venmo&currency=USD`}></script>
           <script is:inline define:vars={{ id: site.paypal.duesHostedButtonId }}>
@@ -49,7 +49,7 @@ import site from '../../data/site.json';
         </div>
 
         <h2>Where the Money Goes</h2>
-        <p>The Civic Club is voluntary, not a mandatory HOA, so everything below is paid for by neighbors who choose to. Dues fund:</p>
+        <p>The KVCC is voluntary, not a mandatory HOA, so everything below is paid for by neighbors who choose to contribute. Dues fund:</p>
         <ul>
           <li><strong>The Smith Protective patrol</strong>, shared with three neighboring civic clubs. Security is the largest line in the budget.</li>
           <li><strong>Legal fees and insurance</strong> for enforcing the deed restrictions.</li>

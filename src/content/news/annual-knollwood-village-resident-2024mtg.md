@@ -19,7 +19,7 @@ date: 2023-12-25
 
 <p>_______________________________________________________________________________________</p>
 
-<p><strong>Meeting Purpose:</strong> This is one of two resident meetings per year for the residents of Knollwood Village to attend to hear updates on Civic Club operations and to ask questions. This meeting Agenda includes:</p>
+<p><strong>Meeting Purpose:</strong> This is one of two resident meetings per year for the residents of Knollwood Village to attend to hear updates on KVCC operations and to ask questions. This meeting Agenda includes:</p>
 
 <ul>
 <li>A summary of our 2023 activities in the areas of finances, architectural control, security, social/community, and other current topics</li>
@@ -38,7 +38,7 @@ date: 2023-12-25
 </ul>
 </li>
 
-<li>Discuss other volunteer roles on the Civic Club</li>
+<li>Discuss other volunteer roles on the KVCC</li>
 
 <li>Discuss possible efforts and activities for 2024</li>
 

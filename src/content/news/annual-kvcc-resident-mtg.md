@@ -20,9 +20,9 @@ date: 2022-12-07
 
 <li>Dial up Option: +1 346 248 7799 US (Houston) | Passcode: 940837</li>
 
-<li>Purpose: This is one of two resident meetings per year for the residents of Knollwood Village to attend to hear updates on Civic Club operations and to ask questions. This meeting Agenda includes:<ul><li>A summary of our 2022 activities in the areas of finances, architectural control, security, social/community, and other current topics </li></ul>
+<li>Purpose: This is one of two resident meetings per year for the residents of Knollwood Village to attend to hear updates on KVCC operations and to ask questions. This meeting Agenda includes:<ul><li>A summary of our 2022 activities in the areas of finances, architectural control, security, social/community, and other current topics </li></ul>
 <ul>
-<li>We will hold an election of officers for the 2023 Civic Club board. Proposed slate includes (all existing in these roles from 2022):
+<li>We will hold an election of officers for the 2023 KVCC board. Proposed slate includes (all existing in these roles from 2022):
 <ul>
 <li>President: Michelle Moudry</li>
 
@@ -34,7 +34,7 @@ date: 2022-12-07
 </ul>
 </li>
 
-<li>Discuss other volunteer roles on the Civic Club</li>
+<li>Discuss other volunteer roles on the KVCC</li>
 
 <li>Discuss possible efforts and activities for 2023</li>
 

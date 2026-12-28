@@ -7,7 +7,7 @@ We get the same questions from closers and agents every week, so here are the an
 
 ## The Short Version
 
-**Knollwood Village Civic Club is a voluntary civic club, not a mandatory homeowners association.** Membership and dues are optional. The club does not have the authority to assess, lien, or foreclose, and no dues obligation runs with the property.
+**Knollwood Village Civic Club is a voluntary civic club, not a mandatory homeowners association.** Membership and dues are optional. The KVCC does not have the authority to assess, lien, or foreclose, and no dues obligation runs with the property.
 
 | Question | Answer |
 |---|---|
@@ -16,8 +16,8 @@ We get the same questions from closers and agents every week, so here are the an
 | Is a resale certificate required or available? | **No.** There is no mandatory association, so we do not issue resale certificates. |
 | Are there transfer fees, estoppel fees, or capitalization fees? | **No.** |
 | Can unpaid dues become a lien on the property? | **No.** Dues are not owed by the property or by any owner. |
-| Is there a management company? | **No.** The club is run by volunteer neighbors. |
-| Are there deed restrictions? | **Yes.** Every section of Knollwood Village and Braes Terrace II has recorded deed restrictions. They are enforced by the club's Architectural Control Committee. |
+| Is there a management company? | **No.** The KVCC is run by volunteer neighbors. |
+| Are there deed restrictions? | **Yes.** Every section of Knollwood Village and Braes Terrace II has recorded deed restrictions. They are enforced by the KVCC's Architectural Control Committee. |
 | Is there an architectural review requirement? | **Yes**, for construction that changes the size, shape, or exterior of a home, and for fences and sheds. See [Building and deed restrictions](/build/). |
 | Is there a security patrol? | Yes, Smith Protective Services, funded by voluntary dues and shared with three neighboring civic clubs. |
 
@@ -25,7 +25,7 @@ We get the same questions from closers and agents every week, so here are the an
 
 - The [deed restrictions for the property's section](/build/#sections). Type the address into the map to find the section and the PDF.
 - The [New Resident Guide](/new-residents/), which covers the patrol, trash days, dues, and how to get on the email list.
-- A note that the club welcomes voluntary dues of $290 a year, which fund the patrol and the rest of what the club does.
+- A note that the KVCC welcomes voluntary dues of $290 a year, which fund the patrol and the rest of what the KVCC does.
 
 ## What We Cannot Provide
 

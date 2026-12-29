@@ -44,4 +44,9 @@ Static site for knollwoodvillage.org, built with Astro. Content is Markdown and 
 3. Commit the changed `public/data/dues/YYYY.json`.
 
 ## Deploy
-Pushes to `main` deploy automatically (GitHub Actions to GitHub Pages for the preview; Cloudflare Pages once connected). See `docs/PLAN.md` for the cutover checklist.
+The live site is knollwoodvillage.org, hosted on Cloudflare Pages (project `knollwood-village`, test address https://knollwood-village.pages.dev). Went live December 29, 2026. Every push to `main` deploys to the live site automatically within about two minutes; the same push also updates the GitHub Pages preview at https://aprilhearne.github.io/Knollwood-Village/.
+
+- Cloudflare build: `npm run build`, output `dist`, Node from `.node-version`. No `BASE_PATH` (the site is at the root).
+- The domain's DNS is on Cloudflare (name servers `monroe` and `randall.ns.cloudflare.com`); the registration stays at HostGator/Launchpad. Email is Google Workspace (MX `smtp.google.com`). `mail`, `ftp`, `webmail`, `cpanel` still point to the old HostGator server, 108.167.182.137, where the WordPress site and old mailboxes remain.
+- `public/_redirects` is honored by Cloudflare. Rules match the path only (never a query string: a rule like `/?p=123` matches the home page), and the first match wins, so specific rules must come before wildcard rules.
+- To roll back: remove the two custom domains from the Pages project and set the apex and `www` records back to 108.167.182.137.

@@ -8,6 +8,7 @@ interface Props { title: string; description?: string; image?: string; noindex?:
 const { title, description = site.tagline, image = '/images/og-default.jpg', noindex = false } = Astro.props;
 const fullTitle = title === 'Home' ? `${site.name} | Houston, TX` : `${title} | ${site.name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const gaId = site.analytics?.googleId || '';
 ---
 <!doctype html>
 <html lang="en">
@@ -29,6 +30,21 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..700,100,1&family=Karla:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  {gaId && (
+    <script is:inline define:vars={{ gaId }}>
+      /* Google Analytics. Loads only on the live domain, so previews and local testing are not counted. */
+      if (/(^|\.)knollwoodvillage\.org$/.test(location.hostname)) {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', gaId);
+      }
+    </script>
+  )}
   <slot name="head" />
 </head>
 <body>

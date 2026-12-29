@@ -9,6 +9,7 @@ Static site for knollwoodvillage.org, built with Astro. Content is Markdown and 
 
 ## Where things live
 - `src/data/site.json`: dues amount and year, role emails, patrol dispatch, phone list, nav, Mailchimp and PayPal IDs. Change the dues amount here and it updates everywhere.
+- Google Analytics: put the property's Measurement ID (`G-...`) in `analytics.googleId` in `src/data/site.json`. The tag is in `src/layouts/Base.astro`, loads on every page, and only runs on knollwoodvillage.org. Empty ID means no tracking.
 - `src/data/officers.json`: officers, board, committees (Contact page).
 - `src/data/newsletters.json`: newsletter archive. Add an entry and drop the PDF in `public/docs/newsletters/` as `KVV-YYYY-QN.pdf`.
 - `src/content/news/*.md`: news posts and events. Frontmatter: `title`, `date`, optional `description`, `eventDate`, `eventEnd`, `location`, `image`. Posts with a future `eventDate` show as "Coming up" on the home page.

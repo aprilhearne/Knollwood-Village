@@ -127,6 +127,9 @@
       "tel": "+17132072222"
     }
   ],
+  "analytics": {
+    "googleId": ""
+  },
   "mailchimp": {
     "action": "https://knollwoodvillage.us4.list-manage.com/subscribe/post?u=d6e549db5a19c924b1d9c7a18&id=2a5fcf43fd&f_id=008f1feaf0",
     "honeypot": "b_d6e549db5a19c924b1d9c7a18_2a5fcf43fd"

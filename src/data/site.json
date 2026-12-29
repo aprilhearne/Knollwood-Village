@@ -128,7 +128,8 @@
     }
   ],
   "analytics": {
-    "googleId": ""
+    "googleTagId": "GTM-5ZVLS64F",
+    "measurementId": "G-QVC96J0KG3"
   },
   "mailchimp": {
     "action": "https://knollwoodvillage.us4.list-manage.com/subscribe/post?u=d6e549db5a19c924b1d9c7a18&id=2a5fcf43fd&f_id=008f1feaf0",

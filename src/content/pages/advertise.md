@@ -1,13 +1,13 @@
 ---
-title: "Advertise in the Knollwood Village Voice Newsletter"
-description: "Reach 624 homes plus out-of-area owners in the Knollwood Village Voice Newsletter. Rates, sizes, and how to submit artwork."
+title: "Advertise with the KVCC"
+description: "Reach your Knollwood Village neighbors in the Knollwood Village Voice Newsletter or in our emails. Rates, sizes, and how to send us your ad."
 ---
 
 The *Knollwood Village Voice Newsletter* is published by the Knollwood Village Civic Club and delivered to all 624 homes between Kirby, Main Street, Stella Link, and S. Braeswood, plus roughly 75 homeowners of record who live outside the neighborhood. It is printed in black and white and also [available online as a PDF](/news/#newsletters).
 
 Every issue carries a message from the President, meeting information, a financial update, a security report, and community news. Advertisements help offset the cost of printing and mailing. Volunteers write, collect ads for, and publish the newsletter, so issues come out when they are ready rather than on fixed dates.
 
-<h2 id="rates">2027 Rates</h2>
+<h2 id="rates">Newsletter Rates for 2027</h2>
 
 Buy four issues up front and save 10%, with guaranteed space and one invoice.
 
@@ -46,6 +46,29 @@ New advertisers: email [advertise@knollwoodvillage.org](mailto:advertise@knollwo
 
 KVCC reserves the right to scale artwork slightly larger or smaller when layout requires it. This is rare.
 
+<h2 id="email-ads">Advertise in Our Emails</h2>
+
+The KVCC emails more than 400 people about neighborhood meetings, events, and news. Email ads run in color and link to your website. You can have an email of your own or a card in one of our regular emails.
+
+<div class="table-wrap">
+<table class="rates">
+<thead>
+<tr><th>Ad</th><th>What You Get</th><th>Price per Email</th></tr>
+</thead>
+<tbody>
+<tr><td>Sponsored email</td><td>An email of its own, all about your business</td><td>$150</td></tr>
+<tr><td>Top card</td><td>A card at the top of a regular KVCC email</td><td>$60</td></tr>
+<tr><td>Bottom card</td><td>A card at the end of a regular KVCC email</td><td>$35</td></tr>
+</tbody>
+</table>
+</div>
+
+For a sponsored email, send us a subject line, up to 200 words, up to three pictures, and one link. For a card, send a headline, up to 40 words, one picture or logo, and one link. Pictures should be JPG or PNG files, and we'll do the layout.
+
+We send one sponsored email a month at most, and security alerts and dues emails don't carry ads. Every ad is marked "Sponsored." We send the emails ourselves and never share our list. The KVCC reviews every ad and may ask for changes or turn one down.
+
+To book, email [advertise@knollwoodvillage.org](mailto:advertise@knollwoodvillage.org) with the ad you'd like and the date you have in mind. Please send your words and pictures at least three business days before. We'll email you an invoice, due in 30 days.
+
 For questions, including sponsored placement on this website, email [advertise@knollwoodvillage.org](mailto:advertise@knollwoodvillage.org).
 
-*Advertiser notice: Knollwood Village Civic Club does not endorse or recommend the advertisers in the newsletter. Before contracting for services, check references and recommendations from independent sources.*
+*Advertiser notice: Knollwood Village Civic Club does not endorse or recommend the advertisers in the newsletter or our emails. Before contracting for services, check references and recommendations from independent sources.*
